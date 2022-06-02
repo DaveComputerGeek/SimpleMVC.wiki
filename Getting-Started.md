@@ -14,6 +14,8 @@ To help keep your application safe, is recommended to separate as much as you ca
 
 ## Opening the Doors to the Public
 
+A quick moment inside your `public` folder, also known as your `Document Root` and is also commonly named `public_html`.
+
 1. Create or Update your `.htaccess` file to be similar to that on the `.htaccess Sample` page.
 2. Create or Update your `index.php` file to be similar to that on the `index.php Sample` page.
 3. Navigate to your application's web address in a internet browser of your choice. (e.g. `https://simplemvc.local`)
